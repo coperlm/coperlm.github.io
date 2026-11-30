@@ -6,7 +6,7 @@
   <link href="https://coperlm.github.io/atom.xml" rel="self"/>
   
   <link href="https://coperlm.github.io/"/>
-  <updated>2026-11-25T14:11:55.326Z</updated>
+  <updated>2026-11-30T14:25:43.085Z</updated>
   <id>https://coperlm.github.io/</id>
   
   <author>
@@ -15,6 +15,36 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>27考研下岸复盘贴</title>
+    <link href="https://coperlm.github.io/2026/11/30/27%E8%80%83%E7%A0%94%E4%B8%8B%E5%B2%B8%E5%A4%8D%E7%9B%98%E8%B4%B4/"/>
+    <id>https://coperlm.github.io/2026/11/30/27%E8%80%83%E7%A0%94%E4%B8%8B%E5%B2%B8%E5%A4%8D%E7%9B%98%E8%B4%B4/</id>
+    <published>2026-11-30T14:21:59.000Z</published>
+    <updated>2026-11-30T14:25:43.085Z</updated>
+    
+    <content type="html"><![CDATA[<p>预估分数：46+52+72+106=276</p>]]></content>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;预估分数：46+52+72+106=276&lt;/p&gt;
+</summary>
+        
+      
+    
+    
+    
+    <category term="生活与杂谈" scheme="https://coperlm.github.io/categories/%E7%94%9F%E6%B4%BB%E4%B8%8E%E6%9D%82%E8%B0%88/"/>
+    
+    
+    <category term="misc" scheme="https://coperlm.github.io/tags/misc/"/>
+    
+    <category term="unfixed" scheme="https://coperlm.github.io/tags/unfixed/"/>
+    
+  </entry>
   
   <entry>
     <title>未来的安全是物理学的</title>
@@ -78,7 +108,7 @@
     <link href="https://coperlm.github.io/2026/10/03/AI%E6%97%B6%E4%BB%A3%E7%9A%84%E7%A8%8B%E5%BA%8F%E5%91%98%E8%A6%81%E8%A2%ABagent%E5%8F%96%E4%BB%A3%E4%BA%86/"/>
     <id>https://coperlm.github.io/2026/10/03/AI%E6%97%B6%E4%BB%A3%E7%9A%84%E7%A8%8B%E5%BA%8F%E5%91%98%E8%A6%81%E8%A2%ABagent%E5%8F%96%E4%BB%A3%E4%BA%86/</id>
     <published>2026-10-02T16:56:50.000Z</published>
-    <updated>2026-10-02T18:37:04.567Z</updated>
+    <updated>2026-11-30T14:24:02.202Z</updated>
     
     <content type="html"><![CDATA[<blockquote><p>逻辑前瞻：AI 拉低了写代码的门槛，人人都能随手搓出系统。但跑通代码不等于理解系统，AI 的天生惰性加上人类的工程信息差，正在制造无数跑得通却拉了一地的黑盒工程。算力燃烧的烟花转瞬即逝，最终的壁垒依然是留在人脑子里的工程严谨度。</p></blockquote><p>AI 解放劳动力的势头，和石器升级到铁器，或是蒸汽机与珍妮纺织机别无二致。从 GPT-3.5 崭露头角，到 GPT-4 系列跃升，再到如今 Claude、Gemini 以及 DeepSeek 的百花齐放；2024 年 AI Agent 已经能让人一下午搭出一个像模像样的 SaaS，今年更是能在 ACM 与 CTF 等竞赛中霸榜。这的确把技术的门槛踹塌，卷出了新高度，但也出现了新的奇观，初学者连题目背景都没看懂，代码却已经跑通了。题是做出来了😋人脑却依旧是空的</p><p>技术从来都是两极分化的放大器。会深度思考的人借它一日千里，但“AI 能写”和“能交付好结果”之间，隔着一条由人把关的深沟</p><p>一个毫无工程经验的小白，平时只会开关机和打字，现在要借 AI 开发一个系统。AI 随手用了 A 框架把功能跑通了，但实际上 A 框架早被社区弃用、甚至暗埋死锁隐患。更好的选型是 B 框架，可这个小白甚至连“框架”这个概念都不存在，他怎么可能知道去提防</p><p>这是 Vibe Coding 的尴尬死穴：工程信息差。就像 AI 为了省事，在工作区给你堆了一大堆零散脆弱的 .sh 脚本，看似跑通了，实则拉了一地；而现代工程明明可以用一个 justfile 优雅地收敛所有流程。但小白连 Rust 生态和现代 CLI 工具的名字都没听过，甚至 AI 直接给他拿 Python 乱炖出一个摇摇欲坠的大型工程，他也只能照单全收。你不知道自己不知道，这才是最致命的</p><p>AI 的本性是迎合且惰性。如果用户不设防，它大概率会挑一条阻力最小、最快把测试跑通、但在工程维护上最拉胯的路来应付。基本上解决方案是：</p><ul><li>使用一些厉害提示词来让 AI 找到更优的实践（Plan 模式）</li><li>让多个会话的 AI 相互对抗</li><li>看顶级开源项目的骨架并品味借用</li></ul><p>时代变了，以前学计算机，路径是 Bottom-up（自底向上），需要你必须先吃完基础知识，然后学习 C 语言甚至操作系统和编译原理这堆苦头，被毒打好几年，才慢慢熬出所谓的工程品味。而现在 AI 时代，路径被颠倒成了 Top-down（自顶向下），用户不需要知道底层怎么打字，只需要拥有批判性思维、知道自己不知道什么、以及设计审判规则的能力，就可能可以做好厉害项目</p><p>相对理想的还是程序员不断去学习，并且能在 AI 的帮助下去理解 AI 真正在干什么和干了什么，并且以严谨的态度找到最佳实践，这才是厉害的新时代程序员。<br>这也从理论上打破了一个最近很有趣的假设：既然编程门槛归零，纯文科生是不是就能轻松抹平与科班生的差距：</p><script type="math/tex; mode=display">\lim (\text{文科生} + \text{Codex}) = \lim (\text{科班生} + \text{Codex}) = \text{Codex 的上限}</script><p>但显然，它们并不收敛于同一个地方。</p><p>归根结底，AI 就像一台高维投影仪，输入一句话，吐出一坨代码，跑通了就 merge，不管里面是 <code>.sh</code> 还是 <code>justfile</code>，全凭运气去赌里面藏着的是现代最佳实践，还是一颗未来才会引爆的雷。过去手写代码的熟练度是程序员的壁垒，但今天生成一段看起来能跑的代码成本已经趋近于零，真正稀缺且珍贵的能力，变成了去审查 AI 写的代码是否优雅、是否严谨、是否是现代最佳实践、边界条件是否经得起推敲。</p><p>Token 只是算力燃烧的烟花，转瞬即逝。唯有学到的东西才是最珍贵的</p>]]></content>
     
@@ -94,7 +124,7 @@
     
     
     
-    <category term="随笔" scheme="https://coperlm.github.io/categories/%E9%9A%8F%E7%AC%94/"/>
+    <category term="生活与杂谈" scheme="https://coperlm.github.io/categories/%E7%94%9F%E6%B4%BB%E4%B8%8E%E6%9D%82%E8%B0%88/"/>
     
     
     <category term="misc" scheme="https://coperlm.github.io/tags/misc/"/>
@@ -536,33 +566,6 @@
     <summary type="html">&lt;p&gt;今天上午捣鼓arch下的hexo博客工作流，感觉没有typora的话插入图片怪怪的，然后配置了一下批量路径转化，虽然还是没那么好用但是起码能用了，单个文件就用传统老办法吧没办法&lt;/p&gt;
 &lt;p&gt;然后同学指出一点，我把一百多张图片放博客里面太抽象了&lt;/p&gt;
 &lt;p&gt;后续我思考了一</summary>
-        
-      
-    
-    
-    
-    <category term="一点小思考" scheme="https://coperlm.github.io/categories/%E4%B8%80%E7%82%B9%E5%B0%8F%E6%80%9D%E8%80%83/"/>
-    
-    
-    <category term="随笔" scheme="https://coperlm.github.io/tags/%E9%9A%8F%E7%AC%94/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>思考为什么博士可以舌战群儒</title>
-    <link href="https://coperlm.github.io/2025/11/11/%E6%80%9D%E8%80%83%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8D%9A%E5%A3%AB%E5%8F%AF%E4%BB%A5%E8%88%8C%E6%88%98%E7%BE%A4%E5%84%92/"/>
-    <id>https://coperlm.github.io/2025/11/11/%E6%80%9D%E8%80%83%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8D%9A%E5%A3%AB%E5%8F%AF%E4%BB%A5%E8%88%8C%E6%88%98%E7%BE%A4%E5%84%92/</id>
-    <published>2025-11-10T16:17:01.000Z</published>
-    <updated>2026-10-04T09:11:10.542Z</updated>
-    
-    <content type="html"><![CDATA[<p>今儿个刷微信视频号，说本科硕士答辩是频频道歉：这是我没考虑到的地方；而博士是舌战群儒，因为自己“是这方面的专家”（补充：这里的<code>舌战群儒</code>并非一味对抗，还有就是评委专家提出的深挖问题和完善思路，但可以规约到”学生本人能很好的回答某一挑战并找到下一步的正确操作（好抽象））。于是乎深入思考了一下这个问题</p><p>先从最基础思考，上述内容是普遍现象——但是有没有例外，就像本硕舌战群儒或者博士频频道歉，好像没有什么会给禁止，所以应当是被允许存在的；结果是，前者肯定嘎嘎牛，后者可能面临二辩甚至延毕~</p><p>甚至有一种感觉（不知道是不是错觉），博士生和本科生区别不是很大，因为成长都是连续的，只不过会有几个时间段，对于技能有不同的增长速度；一般说：需要硕士生的能力，一般指的是思维模式更为先进；简要划分一下：小学毕业是能够识字并算数什么的问题不大，中学毕业是具备了一些学习能力（但不一定是自学能力），大学毕业是具备了一些本专业的专业能力，硕士逐渐专精并有最基础的科研能力，博士则应当具备更强的科研能力，知道自己的这个小方向有什么，需要什么，以及对本领域有进一步的了解，似乎对应论文阅读的精读和泛读。而前后的几个阶段，只不过是人为划定的；但如果目标明确了，就像我想做科研，又或者是我想获得什么什么能力，应当是连续的，区别可能也就环境和资源不同。</p><p>下面是gpt给的回答</p><div class="table-container"><table><thead><tr><th>维度</th><th>硕士</th><th>博士</th></tr></thead><tbody><tr><td><strong>目标</strong></td><td>学习科研方法、完成项目</td><td>创造新知识、建立学术话语权</td></tr><tr><td><strong>问题来源</strong></td><td>导师给定、现成课题</td><td>自主提出问题、构建研究体系</td></tr><tr><td><strong>思维方式</strong></td><td>执行型（如何做）</td><td>探究型（为什么做、能否更好）</td></tr><tr><td><strong>核心能力</strong></td><td>技术实现、数据分析</td><td>问题定义、逻辑推演、批判创新</td></tr><tr><td><strong>心态</strong></td><td>求稳、怕错</td><td>探索、敢质疑、敢承担风险</td></tr></tbody></table></div><p>硕士阶段你在“学怎么当研究者”；博士阶段，你要“变成问题的主人”。（欸嘿，感觉找个好导师好重要~）</p><p>关键点如下：缺乏真正的“问题意识”，科研环境的结构化导致依赖性，思维训练的层次不够，心理和身份转换的障碍</p><p>但是，硕士期间的积累，都为博士打了不可或缺的基础</p><p>最近我写论文就有这种感受，一开始写得一坨，但是觉得自己尽力了；然后麻烦老师指导，指导了很多，进而发现自己之前写的确实是一坨；后来了解了科研应当具备的东西（如上），感觉进步就很快了</p><hr><p>总结一下，博士培养的是独立科研的能力，故而更需要在自己的领域有所建树，这是与前者不同的地方</p><p>说白了，博士毕业就能单干了，肯定得nb一点；怎样变得nb呢？先想怎么单干能有立足之地，然后就kuku往那个方向努力就得了</p><p>我去，我硕士还没考上呢，怎么就开始想读博的事情了（大雾</p><p>就这样吧，晚安玛卡巴卡</p>]]></content>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;今儿个刷微信视频号，说本科硕士答辩是频频道歉：这是我没考虑到的地方；而博士是舌战群儒，因为自己“是这方面的专家”（补充：这里的&lt;code&gt;舌战群儒&lt;/code&gt;并非一味对抗，还有就是评委专家提出的深挖问题和完善思路，但可以规约到”学生本人能很好的回答某一挑战并找到下一步的正</summary>
         
       
     
